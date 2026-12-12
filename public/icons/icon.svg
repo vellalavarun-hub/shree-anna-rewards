@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F4A33" />
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#F5B90A" stroke-width="10" opacity="0.45" />
+  <text x="256" y="200" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="700" letter-spacing="14" fill="#F5B90A">SHREE</text>
+  <text x="256" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="112" font-weight="900" letter-spacing="4" fill="#FFF9EC">ANNA</text>
+  <circle cx="204" cy="368" r="18" fill="#4ADE80" />
+  <circle cx="256" cy="368" r="18" fill="#F5B90A" />
+  <circle cx="308" cy="368" r="18" fill="#E8541F" />
+</svg>
